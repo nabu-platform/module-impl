@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-14T12:29:40.873+02:00" lastModified="2025-08-14T12:30:52.551+02:00" leaf="true" version="6">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.services.organisation.requestCreate</references>
+    <references>moduleImpl.rest.v1.organisation.createInput</references>
+    <references>nabu.frameworks.tasks.providers.human</references>
+</node>

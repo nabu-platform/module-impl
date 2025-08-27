@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-20T13:32:32.281+02:00" lastModified="2025-08-20T13:38:38.218+02:00" leaf="true" version="12">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>nabu.data.xml.Services.unmarshal</references>
+    <references>nabu.frameworks.tasks.crud.task.types.output</references>
+    <references>nabu.frameworks.tasks.crud.task.services.get</references>
+    <references>moduleImpl.services.organisation.requestModuleApproval:input</references>
+    <references>moduleImpl.crud.organisation.services.get</references>
+    <references>moduleImpl.rest.v1.inbox.moduleDetailOutput</references>
+    <references>moduleImpl.crud.module.types.output</references>
+    <references>moduleImpl.crud.module.services.get</references>
+</node>

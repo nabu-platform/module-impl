@@ -1,0 +1,6 @@
+<structure name="requestAccountInput">
+    <field name="email" pattern=".*@.*" type="java.lang.String"/>
+    <field name="givenName" type="java.lang.String"/>
+    <field name="familyName" type="java.lang.String"/>
+    <field name="password" type="java.lang.String"/>
+</structure>

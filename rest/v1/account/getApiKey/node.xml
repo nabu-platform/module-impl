@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-19T10:15:15.670+02:00" lastModified="2025-08-19T11:29:33.539+02:00" leaf="true" version="9">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>nabu.cms.core.services.user.newApiKey</references>
+    <references>java.lang.String</references>
+    <references>be.nabu.libs.authentication.api.Token</references>
+    <references>moduleImpl.rest.v1.account.apiKeyOutput</references>
+    <references>nabu.utils.Date.incrementDuration</references>
+</node>

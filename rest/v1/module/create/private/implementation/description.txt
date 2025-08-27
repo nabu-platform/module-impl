@@ -1,0 +1,3 @@
+We need to figure out which organisation owns the namespace for this module and whether you have permissions there.
+
+You can't have a module called "nabu.frameworks.security" AND a module called "nabu.frameworks", you can however have "nabu.frameworks.security2"

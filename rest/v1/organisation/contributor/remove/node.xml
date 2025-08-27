@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-14T13:20:25.593+02:00" lastModified="2025-08-14T13:44:35.771+02:00" leaf="true" version="6">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.crud.contributor.types.output</references>
+    <references>moduleImpl.rest.v1.organisation.contributor.contributorInput</references>
+    <references>nabu.services.jdbc.Services.delete</references>
+    <references>nabu.cms.core.crud.account.types.output</references>
+    <references>moduleImpl.crud.organisation.types.output</references>
+    <references>moduleImpl.crud.organisation.services.get</references>
+    <references>moduleImpl.crud.contributor.services.list</references>
+    <references>nabu.cms.core.crud.account.services.list</references>
+</node>

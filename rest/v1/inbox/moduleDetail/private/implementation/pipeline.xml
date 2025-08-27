@@ -1,0 +1,7 @@
+<structure interface="moduleImpl.rest.v1.inbox.moduleDetail:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="modules" definition="moduleImpl.crud.module.types.output" enricher="moduleImpl.crud.module.services.list" name="module" persister="moduleImpl.crud.module.batch.updateAll"/>
+    <structure collectionName="Tasks" definition="nabu.frameworks.tasks.crud.task.types.output" enricher="nabu.frameworks.tasks.crud.task.services.list" name="task" persister="nabu.frameworks.tasks.crud.task.batch.updateAll"/>
+    <structure definition="moduleImpl.services.organisation.requestModuleApproval:input" name="taskInput"/>
+</structure>

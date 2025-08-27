@@ -1,0 +1,4 @@
+<structure interface="moduleImpl.rest.v1.module.supportedTypes:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+</structure>

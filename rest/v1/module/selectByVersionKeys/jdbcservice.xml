@@ -1,0 +1,26 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>moduleImpl.rest.v1.module.resolveVersion</outputDefinition>
+	<sql>with released_versions as (
+	select 
+		m.name,
+		mv.major,
+		mv.minor,
+		mv.patch,
+		mv.hash,
+		mv.released,
+		mv.release_notes,
+		m.module_type,
+		mv.id as module_version_id,
+		m.id as module_id, 
+		row_number() over (partition by m.id order by mv.released desc) as rn
+	from module_versions mv join modules m on mv.module_id = m.id
+	where
+		m.disabled = false
+		and m.approved is not null
+		and (m.name || '-' || mv.major || '-' || mv.minor || '-' || mv.patch = any(:moduleVersionKeys)
+			or m.name || '-' || mv.major || '-' || mv.minor = any(:moduleVersionKeys)
+			or m.name || '-' || mv.major = any(:moduleVersionKeys)
+			or m.name = any(:moduleVersionKeys))
+) 
+select * from released_versions rv where rv.rn = 1</sql>
+</jdbcService>

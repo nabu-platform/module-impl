@@ -1,0 +1,5 @@
+<structure interface="be.nabu.libs.authentication.api.PotentialPermissionHandler.hasPotentialPermission" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="contributors" definition="moduleImpl.crud.contributor.types.output" enricher="moduleImpl.crud.contributor.services.list" minOccurs="0" name="contributor" persister="moduleImpl.crud.contributor.batch.updateAll"/>
+</structure>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-12T13:42:34.012+02:00" lastModified="2025-08-27T10:59:26.757+02:00" leaf="true" version="54">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>nabu.frameworks.datastore.Services.store</references>
+    <references>nabu.utils.Security.digest</references>
+    <references>nabu.utils.types.UriComponents</references>
+    <references>nabu.web.application.Services.hasPermission</references>
+    <references>nabu.utils.Date.now</references>
+    <references>nabu.utils.Server.uuid</references>
+    <references>nabu.utils.Uri.toComponents</references>
+    <references>moduleApi.data.types.moduleVersion</references>
+    <references>nabu.utils.Resource.guess</references>
+    <references>nabu.utils.Bytes.toHexString</references>
+    <references>moduleApi.api.v1.module.releaseOutput</references>
+    <references>be.nabu.libs.authentication.api.Token</references>
+    <references>nabu.utils.Date.parse</references>
+    <references>moduleApi.api.v1.module.releaseInput</references>
+    <references>moduleImpl.crud.moduleVersion.services.list</references>
+    <references>nabu.services.jdbc.Services.insert</references>
+    <references>moduleApi.api.v1.module.release</references>
+    <references>moduleApi.data.types.moduleDependency</references>
+    <references>java.lang.Boolean</references>
+    <references>java.lang.String</references>
+    <references>moduleImpl.crud.module.types.output</references>
+    <references>moduleImpl.crud.module.services.list</references>
+</node>

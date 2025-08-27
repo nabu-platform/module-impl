@@ -1,0 +1,7 @@
+<structure name="pipeline">
+    <structure name="input">
+        <field name="moduleId" pattern="[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}|[0-9a-fA-F]{32}" type="java.util.UUID"/>
+    </structure>
+    <structure name="output"/>
+    <structure collectionName="modules" definition="moduleImpl.crud.module.types.output" enricher="moduleImpl.crud.module.services.list" name="module" persister="moduleImpl.crud.module.batch.updateAll"/>
+</structure>

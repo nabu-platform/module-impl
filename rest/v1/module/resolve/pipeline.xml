@@ -1,0 +1,15 @@
+<structure name="pipeline">
+    <structure name="input">
+        <structure definition="moduleApi.api.v1.module.checkModuleInput" maxOccurs="unbounded" minOccurs="0" name="modules"/>
+        <field minOccurs="0" name="recursive" type="java.lang.Boolean"/>
+        <field comment="Modules to ignore because they have already been included" maxOccurs="unbounded" minOccurs="0" name="ignoreModules" type="java.lang.String"/>
+    </structure>
+    <structure name="output">
+        <structure definition="moduleApi.api.v1.module.checkModuleOutput" maxOccurs="unbounded" minOccurs="0" name="modules"/>
+        <structure allow="name, repository, major, minor, patch" comment="Dependencies that can not be resolved, probably because they live in a different repository?" definition="moduleApi.api.v1.module.moduleDependency" maxOccurs="unbounded" minOccurs="0" name="unresolved"/>
+    </structure>
+    <field maxOccurs="unbounded" minOccurs="0" name="moduleVersionKeys" type="java.lang.String"/>
+    <structure definition="moduleImpl.rest.v1.module.resolveVersion" maxOccurs="unbounded" minOccurs="0" name="actualResults"/>
+    <structure collectionName="moduleDependencies" definition="moduleImpl.crud.moduleDependency.types.output" enricher="moduleImpl.crud.moduleDependency.services.list" maxOccurs="unbounded" minOccurs="0" name="dependenciesToResolve" persister="moduleImpl.crud.moduleDependency.batch.updateAll"/>
+    <field maxOccurs="unbounded" minOccurs="0" name="modulesToIgnore" type="java.lang.String"/>
+</structure>

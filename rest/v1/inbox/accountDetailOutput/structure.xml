@@ -1,0 +1,1 @@
+<structure allow="id, alias, realm, givenName, familyName" name="accountDetailOutput" superType="nabu.cms.core.types.emodel.core.Account"/>

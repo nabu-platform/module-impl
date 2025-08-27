@@ -1,0 +1,83 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="99a94bfe9e554113a725b9090718db44"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="c88cfba3548a4d71a8804e9bcbaf8acb"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="9192fad5956d458d8168ceee8b458683"
+				serviceId="nabu.cms.core.services.user.newApiKey"
+				resultName="resulta3e9bfb489454103b5a328c5452ea03a"
+				temporaryMapping="true"
+				x="94"
+				y="41"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="41c704105ba3433c8a212f95b80100dc"
+					fixedValue="false">
+				<from>input/webApplicationId</from>
+				<to>applicationId</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="21d3635fa29c4c519d95e85470a0a43a"
+					fixedValue="false">
+				<from>input/token/authenticationId</from>
+				<to>userId</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="834ddc5ca501414586961974b7648439"
+					fixedValue="true">
+				<from>P3M</from>
+				<to>duration</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="14b9638d64d54e45a630ac5cf33b361c"
+				fixedValue="false">
+			<from>resulta3e9bfb489454103b5a328c5452ea03a/apiKey</from>
+			<to>output/content/apiKey</to>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="051bb141f5ff419f9a953959229c853d"
+				serviceId="nabu.utils.Date.incrementDuration"
+				resultName="result91a2ea7310bd405194f501596f3b10ed"
+				temporaryMapping="true"
+				x="334"
+				y="279"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="53b7196d0f7247b399cffabb0998cd13"
+					fixedValue="true">
+				<from>P3M</from>
+				<to>duration</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="fbeb5f0157ba4a9384425675cfafc000"
+					fixedValue="true">
+				<from>UTC</from>
+				<to>timezone</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="5ba8c970f0084e8686a58199a82fde60"
+				fixedValue="false">
+			<from>result91a2ea7310bd405194f501596f3b10ed/date</from>
+			<to>output/content/validUntil</to>
+		</steps>
+	</steps>
+</sequence>

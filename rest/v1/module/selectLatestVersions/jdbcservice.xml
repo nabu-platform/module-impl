@@ -1,0 +1,19 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>moduleImpl.rest.v1.module.selectLatestVersionsOutput</outputDefinition>
+	<sql>with released_versions as (
+	select mv.*, row_number() over (partition by module_id order by released desc) as rn
+	from module_versions mv
+	where (:moduleId is null or mv.module_id = any(:moduleId))
+		and disabled = false
+)
+select 
+	rv.id,
+	rv.released,
+	rv.release_notes,
+	rv.module_id,
+	rv.hash,
+	rv.major,
+	rv.minor,
+	rv.patch
+from released_versions rv where rv.rn = 1</sql>
+</jdbcService>

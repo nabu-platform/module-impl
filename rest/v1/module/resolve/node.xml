@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.services.vm.VMServiceManager" created="2025-08-27T10:39:41.791+02:00" lastModified="2025-08-27T11:06:43.190+02:00" leaf="true" version="20">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleApi.api.v1.module.moduleDependency</references>
+    <references>nabu.utils.String.join</references>
+    <references>moduleImpl.rest.v1.module.resolveVersion</references>
+    <references>moduleApi.api.v1.module.checkModuleInput</references>
+    <references>moduleImpl.crud.moduleDependency.services.list</references>
+    <references>moduleImpl.rest.v1.module.resolve</references>
+    <references>moduleImpl.rest.v1.module.selectByVersionKeys</references>
+    <references>java.lang.Boolean</references>
+    <references>moduleApi.api.v1.module.checkModuleOutput</references>
+    <references>moduleImpl.crud.moduleDependency.types.output</references>
+    <references>java.lang.String</references>
+    <references>nabu.utils.List.addAll</references>
+</node>

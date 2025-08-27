@@ -1,0 +1,6 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>moduleImpl.databases.main.types.namespace</outputDefinition>
+	<sql>select * from namespaces ns
+where :moduleName like ns.name || '.%'
+	and ns.disabled = false</sql>
+</jdbcService>

@@ -1,0 +1,4 @@
+<structure interface="moduleImpl.rest.v1.account.getApiKey:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+</structure>

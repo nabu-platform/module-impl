@@ -1,0 +1,11 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>moduleApi.data.types.module</outputDefinition>
+	<sql>select * from modules m
+where (:moduleType is null or m.module_type = any(:moduleType))
+	and (m.deprecated is null or (:includeDeprecated is not null and :includeDeprecated = true))
+	and (:q is null or lower(m.name) like '%' || lower(:q) || '%' or lower(m.title) like '%' || lower(:q) || '%' or lower(m.description) like '%' || lower(:q) || '%')
+	and m.disabled = false
+	and (:namespace is null or lower(m.name) like lower(:namespace) || '.%')
+	and approved is not null
+	and (:moduleName is null or lower(m.name) = lower(:moduleName))</sql>
+</jdbcService>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<webModule>
+    <path>/otr</path>
+    <webFragments>moduleImpl.rest.v1.organisation.list</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.create</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.contributor.list</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.contributor.remove</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.contributor.add</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.namespace.list</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.namespace.request</webFragments>
+</webModule>

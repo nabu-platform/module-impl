@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-20T13:35:03.976+02:00" lastModified="2025-08-20T13:40:21.291+02:00" leaf="true" version="7">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>nabu.data.xml.Services.unmarshal</references>
+    <references>nabu.frameworks.tasks.crud.task.types.output</references>
+    <references>nabu.frameworks.tasks.crud.task.services.get</references>
+    <references>nabu.cms.core.crud.account.services.get</references>
+    <references>moduleImpl.rest.v1.inbox.accountDetailOutput</references>
+    <references>moduleImpl.services.organisation.requestAccountVerification:input</references>
+</node>

@@ -1,0 +1,1 @@
+<structure allow="id, created, name, description" name="organisationOutput" superType="moduleImpl.databases.main.types.organisation"/>

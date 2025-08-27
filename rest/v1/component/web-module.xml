@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<webModule>
+    <webFragments>moduleImpl.rest.v1.module.component</webFragments>
+    <webFragments>moduleImpl.rest.v1.organisation.component</webFragments>
+    <webFragments>moduleImpl.rest.v1.account.component</webFragments>
+    <webFragments>moduleImpl.rest.v1.inbox.component</webFragments>
+</webModule>

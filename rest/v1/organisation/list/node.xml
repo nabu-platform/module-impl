@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-14T10:16:32.023+02:00" lastModified="2025-08-14T14:53:09.100+02:00" leaf="true" version="28">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>nabu.services.jdbc.Services.paging</references>
+    <references>nabu.web.application.Services.hasPermission</references>
+    <references>moduleImpl.rest.v1.organisation.selectMyOrganisations</references>
+    <references>nabu.services.jdbc.Services.page</references>
+    <references>java.lang.Boolean</references>
+    <references>moduleImpl.rest.v1.organisation.organisationList</references>
+    <references>java.lang.String</references>
+    <references>be.nabu.libs.authentication.api.Token</references>
+    <references>moduleImpl.crud.organisation.services.list</references>
+</node>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.services.jdbc.JDBCServiceManager" created="2025-08-27T10:42:35.219+02:00" lastModified="2025-08-27T11:16:47.772+02:00" leaf="false" version="18">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>java.lang.String</references>
+    <references>java.lang.Long</references>
+    <references>java.lang.Integer</references>
+    <references>java.lang.Boolean</references>
+    <references>be.nabu.libs.services.jdbc.AffixInput</references>
+    <references>moduleImpl.rest.v1.module.selectByVersionKeys.parameters</references>
+    <references>be.nabu.libs.types.api.KeyValuePair</references>
+    <references>moduleImpl.rest.v1.module.resolveVersion</references>
+    <references>be.nabu.libs.services.jdbc.api.Statistic</references>
+    <references>java.lang.Long</references>
+    <references>java.lang.Boolean</references>
+</node>

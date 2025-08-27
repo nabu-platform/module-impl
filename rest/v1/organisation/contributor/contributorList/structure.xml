@@ -1,0 +1,4 @@
+<structure name="contributorList">
+    <structure definition="moduleImpl.rest.v1.organisation.contributor.contributorOutput" maxOccurs="unbounded" minOccurs="0" name="contributors"/>
+    <structure definition="be.nabu.eai.repository.api.Page" minOccurs="0" name="page"/>
+</structure>

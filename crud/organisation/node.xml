@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.services.crud.CRUDArtifactManager" created="2025-08-12T15:20:33.204+02:00" lastModified="2025-08-14T13:11:35.576+02:00" leaf="false" version="5">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.databases.main.types.organisation</references>
+    <references>nabu.services.crud.provider.basic.provider</references>
+</node>

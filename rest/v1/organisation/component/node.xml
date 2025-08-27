@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.web.component.WebComponentManager" created="2025-08-14T10:20:08.099+02:00" lastModified="2025-08-14T15:00:24.904+02:00" leaf="true" version="9">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.rest.v1.organisation.list</references>
+    <references>moduleImpl.rest.v1.organisation.create</references>
+    <references>moduleImpl.rest.v1.organisation.contributor.list</references>
+    <references>moduleImpl.rest.v1.organisation.contributor.remove</references>
+    <references>moduleImpl.rest.v1.organisation.contributor.add</references>
+    <references>moduleImpl.rest.v1.organisation.namespace.list</references>
+    <references>moduleImpl.rest.v1.organisation.namespace.request</references>
+</node>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.web.component.WebComponentManager" created="2025-08-12T15:56:59.415+02:00" lastModified="2025-08-20T15:05:10.500+02:00" leaf="true" version="7">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.rest.v1.module.create</references>
+    <references>moduleImpl.rest.v1.module.release</references>
+    <references>moduleImpl.rest.v1.module.check</references>
+    <references>moduleImpl.rest.v1.module.download</references>
+    <references>moduleImpl.rest.v1.module.list</references>
+    <references>moduleImpl.rest.v1.module.versions</references>
+    <references>moduleImpl.rest.v1.module.supportedTypes</references>
+    <references>moduleImpl.rest.v1.module.get</references>
+    <references>moduleImpl.rest.v1.module.version</references>
+    <tags>Module</tags>
+</node>

@@ -1,0 +1,5 @@
+<structure interface="$self:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="modules" definition="moduleApi.data.types.module" minOccurs="0" name="module"/>
+</structure>

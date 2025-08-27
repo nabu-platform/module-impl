@@ -1,0 +1,9 @@
+<structure interface="moduleImpl.rest.v1.module.check:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="modules" definition="moduleImpl.crud.module.types.output" enricher="moduleImpl.crud.module.services.list" maxOccurs="unbounded" minOccurs="0" name="modules" persister="moduleImpl.crud.module.batch.updateAll"/>
+    <field minOccurs="0" name="size" type="java.lang.Integer"/>
+    <structure collectionName="modules" definition="moduleImpl.crud.module.types.output" enricher="moduleImpl.crud.module.services.list" minOccurs="0" name="module" persister="moduleImpl.crud.module.batch.updateAll"/>
+    <field maxOccurs="unbounded" minOccurs="0" name="orderBy" type="java.lang.String"/>
+    <structure collectionName="moduleVersions" definition="moduleImpl.crud.moduleVersion.types.output" enricher="moduleImpl.crud.moduleVersion.services.list" minOccurs="0" name="version" persister="moduleImpl.crud.moduleVersion.batch.updateAll"/>
+</structure>

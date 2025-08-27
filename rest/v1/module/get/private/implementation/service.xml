@@ -1,0 +1,76 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="f514c8bc7f274b4890abfcb1f7ef97fc"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="7667eb3a83d448a48d9ff3cc4ee02f66"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="a3fcc822f24743daa05a514b44c6b5f5"
+				serviceId="moduleImpl.rest.v1.module.searchModules"
+				resultName="resultfe3f9e4407dd4e7e947b63252ce3d710"
+				temporaryMapping="true"
+				x="195"
+				y="111"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="e2e056a5ad26408cac60d811af034125"
+					fixedValue="false">
+				<from>input/path/moduleName</from>
+				<to>parameters/moduleName</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="b78e9d35fa644b1cab609a0e2cc97cc7"
+				fixedValue="false">
+			<from>resultfe3f9e4407dd4e7e947b63252ce3d710/results[0]</from>
+			<to>output/content</to>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="0a35e0036e204b7aa4c5abe3426ea843"
+				fixedValue="false">
+			<from>resultfe3f9e4407dd4e7e947b63252ce3d710/results[0]</from>
+			<to>module</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="c7fe758a593947bdb67a5a9516947934"
+			label="module"
+			lineNumber="3">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="700b7cdd2f8041fa9b0858f7c14e30b7"
+				serviceId="moduleImpl.rest.v1.module.selectLatestVersions"
+				resultName="result0353279b572c4c5caff05c5fb74b34d8"
+				temporaryMapping="true"
+				x="132"
+				y="92"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="9868ea9fb8cd44e6a03e690627db6266"
+					fixedValue="false">
+				<from>module/id</from>
+				<to>parameters/moduleId[0]</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="4e2d9efe43a443c1826884deeaa6ef0d"
+				mask="true"
+				fixedValue="false">
+			<from>result0353279b572c4c5caff05c5fb74b34d8/results[0]</from>
+			<to>output/content/lastRelease</to>
+		</steps>
+	</steps>
+</sequence>

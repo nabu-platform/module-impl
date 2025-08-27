@@ -1,0 +1,7 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>moduleImpl.databases.main.types.namespace</outputDefinition>
+	<sql>select *
+from namespaces
+where lower(name) like lower(:namespace) || '.%'
+	or lower(:namespace) like lower(name) || '.%'</sql>
+</jdbcService>

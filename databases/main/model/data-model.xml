@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<dataModel>
+    <entries>
+        <synchronize>true</synchronize>
+        <type>moduleImpl.databases.main.types.organisation</type>
+        <x>210</x>
+        <y>344</y>
+    </entries>
+    <entries>
+        <synchronize>true</synchronize>
+        <type>moduleImpl.databases.main.types.namespace</type>
+        <x>788</x>
+        <y>193</y>
+    </entries>
+    <entries>
+        <synchronize>true</synchronize>
+        <type>moduleImpl.databases.main.types.contributor</type>
+        <x>843</x>
+        <y>594</y>
+    </entries>
+    <entries>
+        <synchronize>true</synchronize>
+        <type>moduleImpl.databases.main.types.moduleType</type>
+        <x>826</x>
+        <y>779</y>
+    </entries>
+    <type>DATABASE</type>
+</dataModel>

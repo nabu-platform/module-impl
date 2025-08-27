@@ -1,0 +1,4 @@
+<structure name="apiKeyOutput">
+    <field name="apiKey" type="java.lang.String"/>
+    <field name="validUntil" timezone="UTC" type="java.util.Date"/>
+</structure>

@@ -1,0 +1,7 @@
+<structure name="parameter">
+    <field maxOccurs="unbounded" minOccurs="0" name="moduleType" type="java.lang.String"/>
+    <field minOccurs="0" name="includeDeprecated" type="java.lang.Boolean"/>
+    <field minOccurs="0" name="q" type="java.lang.String"/>
+    <field minOccurs="0" name="namespace" type="java.lang.String"/>
+    <field minOccurs="0" name="moduleName" type="java.lang.String"/>
+</structure>

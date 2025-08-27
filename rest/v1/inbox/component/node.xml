@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.web.component.WebComponentManager" created="2025-08-20T13:34:49.964+02:00" lastModified="2025-08-20T13:40:26.151+02:00" leaf="true" version="5">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.rest.v1.inbox.moduleDetail</references>
+    <references>moduleImpl.rest.v1.inbox.accountDetail</references>
+</node>

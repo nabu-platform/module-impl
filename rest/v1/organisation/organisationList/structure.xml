@@ -1,0 +1,4 @@
+<structure name="organisationList">
+    <structure allow="created, name, description" definition="moduleImpl.rest.v1.organisation.organisationOutput" maxOccurs="unbounded" minOccurs="0" name="organisations"/>
+    <structure definition="be.nabu.eai.repository.api.Page" minOccurs="0" name="page"/>
+</structure>

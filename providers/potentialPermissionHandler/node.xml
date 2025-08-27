@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.services.vm.VMServiceManager" created="2025-08-13T16:46:21.412+02:00" lastModified="2025-08-13T16:48:30.988+02:00" leaf="true" version="4">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.crud.contributor.types.output</references>
+    <references>nabu.cms.core.providers.security.potentialPermissionHandler</references>
+    <references>java.lang.Boolean</references>
+    <references>moduleImpl.crud.contributor.services.list</references>
+    <references>java.lang.String</references>
+    <references>be.nabu.libs.authentication.api.PotentialPermissionHandler.hasPotentialPermission</references>
+    <references>be.nabu.libs.authentication.api.Token</references>
+</node>

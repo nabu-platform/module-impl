@@ -1,0 +1,1 @@
+<structure allow="id, released, moduleId, releaseNotes, hash, major, minor, patch" name="selectLatestVersionsOutput" superType="moduleApi.data.types.moduleVersion"/>

@@ -1,0 +1,6 @@
+<structure interface="moduleImpl.rest.v1.account.request:api" name="pipeline">
+    <structure name="input" validate="true"/>
+    <structure name="output"/>
+    <structure collectionName="accounts" definition="nabu.cms.core.crud.account.types.output" duplicate="id, created, modified" enricher="nabu.cms.core.crud.account.services.list" name="account" persister="nabu.cms.core.crud.account.batch.updateAll"/>
+    <structure collectionName="accounts" definition="nabu.cms.core.crud.account.types.output" duplicate="id, created, modified" enricher="nabu.cms.core.crud.account.services.list" minOccurs="0" name="existing" persister="nabu.cms.core.crud.account.batch.updateAll"/>
+</structure>

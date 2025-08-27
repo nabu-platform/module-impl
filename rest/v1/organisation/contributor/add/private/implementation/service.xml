@@ -1,0 +1,152 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="335249f54059405eba784530cebac3c5"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="6101027095c04e3b9cf1e5e8de4ddec4"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="794ae4e07ff0418eb941593763277747"
+				serviceId="moduleImpl.crud.organisation.services.get"
+				resultName="resultb230f95a199e4c77b60725ddd71096d4"
+				temporaryMapping="true"
+				x="81"
+				y="57"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="326a1ede914c4baa96aa41c96ae7248b"
+					fixedValue="false">
+				<from>input/path/organisationId</from>
+				<to>id</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="6e8af83ab67d4d40a9e24f73b6067049"
+				fixedValue="false">
+			<from>resultb230f95a199e4c77b60725ddd71096d4/result</from>
+			<to>organisation</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Throw"
+			disabled="false"
+			id="8846ae27bb8c42429be0df454041b4c7"
+			label="!organisation"
+			lineNumber="3"
+			code="404"
+			whitelist="false" xsi:nil="true"/>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="22c0965ac85d4c61b77353fc3eb12ce0"
+			lineNumber="4">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="cf0fa67b526046389d2eebc12a08c3d2"
+				serviceId="nabu.cms.core.crud.account.services.list"
+				resultName="result318d028b20c64913b52f05735fbbf0e2"
+				temporaryMapping="true"
+				x="30"
+				y="87"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="2c50792e702642eb89629e0cca7d1116"
+					fixedValue="false">
+				<from>input/content/alias</from>
+				<to>filter/alias[0]</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="f1a1253d0dca45f6b4c30b2dc5bdf929"
+				fixedValue="false">
+			<from>result318d028b20c64913b52f05735fbbf0e2/results[0]</from>
+			<to>account</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Throw"
+			disabled="false"
+			id="02e2665cd9f945f08ea46ffc18914801"
+			label="!account"
+			lineNumber="5"
+			code="404"
+			whitelist="false" xsi:nil="true"/>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="b619742ae6614872b7ca2f98fcdb2646"
+			lineNumber="6">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="3dcebd6d64d747209021ee758f44629f"
+				serviceId="moduleImpl.crud.contributor.services.list"
+				resultName="resultcd09dfa45f67488e8c86660fe6696ce5"
+				temporaryMapping="true"
+				x="59"
+				y="94"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="8cebba298c434af6a41bcd9327c6badd"
+					fixedValue="false">
+				<from>organisation/id</from>
+				<to>filter/organisationId[0]</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="4bc82244286544649cb5f9d5184aa642"
+					fixedValue="false">
+				<from>account/id</from>
+				<to>filter/authenticationId[0]</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="276363708b874fc3a09f4a4953aae7ab"
+				fixedValue="false">
+			<from>resultcd09dfa45f67488e8c86660fe6696ce5/results[0]</from>
+			<to>contributor</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			comment="If not yet a contributor, add the user"
+			disabled="false"
+			id="48ca76617d8a4f33ae6b491041d2b1a5"
+			label="!contributor"
+			lineNumber="7">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="8ac522ead17d45d8a1842746c963f430"
+				serviceId="moduleImpl.crud.contributor.services.create"
+				resultName="result9cdc515b55c9442380e12b2d56b31664"
+				temporaryMapping="true"
+				x="320"
+				y="90"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="cae5ce7c24bb402aaf29bdb82a2f39e4"
+					fixedValue="false">
+				<from>account/id</from>
+				<to>instance/authenticationId</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="49ca21f46aa74005a3ea76f77230a20f"
+					fixedValue="false">
+				<from>input/path/organisationId</from>
+				<to>instance/organisationId</to>
+			</steps>
+		</steps>
+	</steps>
+</sequence>

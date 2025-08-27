@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<webModule>
+    <webFragments>moduleImpl.rest.v1.module.create</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.release</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.check</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.download</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.list</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.versions</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.supportedTypes</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.get</webFragments>
+    <webFragments>moduleImpl.rest.v1.module.version</webFragments>
+</webModule>

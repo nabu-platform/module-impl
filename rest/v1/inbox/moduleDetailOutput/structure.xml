@@ -1,0 +1,3 @@
+<structure allow="id, name, title, description, moduleType, author, license, homePage" name="moduleDetail" superType="moduleApi.data.types.module">
+    <structure collectionName="organisations" definition="moduleImpl.databases.main.types.organisation" name="organisation"/>
+</structure>

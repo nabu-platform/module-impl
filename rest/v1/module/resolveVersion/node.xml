@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.types.structure.StructureManager" created="2025-08-27T10:46:58.970+02:00" lastModified="2025-08-27T10:47:50.426+02:00" leaf="true" version="5">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleApi.api.v1.module.checkModuleOutput</references>
+    <references>moduleApi.data.types.moduleVersion</references>
+    <references>java.util.UUID</references>
+    <references>moduleApi.data.types.module</references>
+</node>

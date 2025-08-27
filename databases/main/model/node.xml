@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.data.model.DataModelManager" created="2025-08-11T16:14:45.183+02:00" lastModified="2025-08-19T17:12:32.392+02:00" leaf="true" name="Model" version="14">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.databases.main.types.organisation</references>
+    <references>moduleImpl.databases.main.types.namespace</references>
+    <references>moduleImpl.databases.main.types.contributor</references>
+    <references>moduleImpl.databases.main.types.moduleType</references>
+</node>

@@ -1,0 +1,4 @@
+<structure name="namespaceList">
+    <structure allow="name, challenge, challengeMethod, approved" definition="moduleImpl.rest.v1.organisation.namespace.namespaceOutput" maxOccurs="unbounded" minOccurs="0" name="namespaces"/>
+    <structure definition="be.nabu.eai.repository.api.Page" minOccurs="0" name="page"/>
+</structure>

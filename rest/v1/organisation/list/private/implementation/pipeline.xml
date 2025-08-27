@@ -1,0 +1,5 @@
+<structure interface="moduleImpl.rest.v1.organisation.list:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <field name="canManage" type="java.lang.Boolean"/>
+</structure>

@@ -1,0 +1,7 @@
+<structure interface="moduleImpl.rest.v1.module.list:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="modules" definition="moduleApi.data.types.module" maxOccurs="unbounded" minOccurs="0" name="modules"/>
+    <structure collectionName="modules" definition="moduleApi.data.types.module" minOccurs="0" name="module"/>
+    <structure allow="id, released, moduleId, releaseNotes, hash, major, minor, patch" definition="moduleImpl.rest.v1.module.selectLatestVersionsOutput" maxOccurs="unbounded" minOccurs="0" name="versions"/>
+</structure>

@@ -1,0 +1,30 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="0b3f7a89193e4f7c956b290f3ceb9cfe"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="76d4ee5de8fc4f8eb54b7ea2319a140f"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="d3644c2ca90a4fdda9bd6c1c86214f9b"
+				serviceId="moduleImpl.services.organisation.requestCreate"
+				resultName="result7664247a460344f8999dd155022c3205"
+				temporaryMapping="true"
+				x="30"
+				y="30"
+				invocationOrder="0"
+				target="nabu.frameworks.tasks.providers.human"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="d8a1b01978e84dcd9a3385cd9e0fd9d3"
+					fixedValue="false">
+				<from>input/content</from>
+				<to>organisation</to>
+			</steps>
+		</steps>
+	</steps>
+</sequence>

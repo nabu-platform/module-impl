@@ -1,0 +1,5 @@
+<structure interface="moduleImpl.rest.v1.organisation.contributor.list:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="contributors" definition="moduleImpl.crud.contributor.types.output" enricher="moduleImpl.crud.contributor.services.list" maxOccurs="unbounded" minOccurs="0" name="contributors" persister="moduleImpl.crud.contributor.batch.updateAll"/>
+</structure>

@@ -1,0 +1,10 @@
+<structure interface="moduleImpl.rest.v1.module.release:api" name="pipeline">
+    <structure name="input" validate="true"/>
+    <structure name="output"/>
+    <field minOccurs="0" name="hash" type="java.lang.String"/>
+    <structure collectionName="modules" definition="moduleImpl.crud.module.types.output" enricher="moduleImpl.crud.module.services.list" minOccurs="0" name="module" persister="moduleImpl.crud.module.batch.updateAll"/>
+    <structure collectionName="moduleVersions" definition="moduleApi.data.types.moduleVersion" name="version"/>
+    <field name="allowed" type="java.lang.Boolean"/>
+    <structure collectionName="moduleDependencies" definition="moduleApi.data.types.moduleDependency" maxOccurs="unbounded" minOccurs="0" name="dependencies"/>
+    <structure definition="nabu.utils.types.UriComponents" minOccurs="0" name="components"/>
+</structure>

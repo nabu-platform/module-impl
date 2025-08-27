@@ -1,0 +1,37 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="5a4b69c868ff49b1830ac9b1d4f40c38"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="53f714c3ebea43758a7643260584b468"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="060568a9383b4723bbb37319066b3520"
+				serviceId="moduleImpl.services.organisation.requestNamespace"
+				resultName="resultd6d2ceeab9f6440c8cc7d8039879f5e6"
+				temporaryMapping="true"
+				x="195"
+				y="119"
+				invocationOrder="0"
+				target="nabu.frameworks.tasks.providers.human"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="272cd575cd3a49ccb8a00f93e8d80473"
+					fixedValue="false">
+				<from>input/content</from>
+				<to>namespace</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="1fec56db3149491f94d781b87c3163bc"
+					fixedValue="false">
+				<from>input/path/organisationId</from>
+				<to>organisationId</to>
+			</steps>
+		</steps>
+	</steps>
+</sequence>

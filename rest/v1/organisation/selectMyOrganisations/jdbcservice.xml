@@ -1,0 +1,9 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>moduleImpl.databases.main.types.organisation</outputDefinition>
+	<sql>select * from organisations o
+	join contributors c on c.organisation_id = o.id
+where c.authentication_id = :authenticationId
+	and o.disabled = false
+	and (:q is null or lower(o.name) like '%' || lower(:q) || '%' or lower(o.description) like '%' || lower(:q) || '%')
+	and (:ids is null or o.id = any(:ids))</sql>
+</jdbcService>

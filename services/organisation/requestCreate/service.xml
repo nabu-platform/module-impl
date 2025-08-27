@@ -1,0 +1,149 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="1adf12bf92e24e2ba14530c0e12bfc5c"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			comment="Map initial"
+			disabled="false"
+			id="e63526427a074b7ca0194e07e7f67a19"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="e15c46213566488b8c438cf32025f58c"
+				fixedValue="false">
+			<from>input/organisation</from>
+			<to>organisation</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			comment="Map rest"
+			disabled="false"
+			id="2403015d5061475586154a288f3c923b"
+			lineNumber="3">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="b11d6242ec93406d94dcef85f7014121"
+				serviceId="nabu.utils.Date.now"
+				resultName="result75b507589a2d44d3ae7bc466819c4878"
+				temporaryMapping="true"
+				x="1006"
+				y="133"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="49c43c3448594a2eb820958e970126e6"
+				fixedValue="false">
+			<from>result75b507589a2d44d3ae7bc466819c4878/date</from>
+			<to>organisation/created</to>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="e04d8d25d86c44349aa5760e7d502367"
+				fixedValue="true">
+			<from>false</from>
+			<to>organisation/disabled</to>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="1a2a381a02b4421f8c4dc8055abe8cfe"
+				serviceId="nabu.utils.Server.uuid"
+				resultName="resultc29c1fd264f343fcbec7bdf9c1bfefc7"
+				temporaryMapping="true"
+				x="960"
+				y="254"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="5c6574203765456694edbe4119243801"
+				fixedValue="false">
+			<from>resultc29c1fd264f343fcbec7bdf9c1bfefc7/uuid</from>
+			<to>organisation/id</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="2ede0a031383493b97efcb361b7bb465"
+			lineNumber="4">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="1f5f323589fc41bdb5858a64739aeaa2"
+				serviceId="nabu.services.jdbc.Services.insert"
+				resultName="result344f53d81d524737911956497b86e6e3"
+				temporaryMapping="true"
+				x="156"
+				y="66"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="1f1bd664f6424f2ab734a9f401eaa06d"
+					fixedValue="false">
+				<from>organisation</from>
+				<to>instances[0]</to>
+			</steps>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="9ed761de49644cb5b234a92ddb2aecf5"
+			lineNumber="5">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="2b92844bcd6548e481f82c0bd01a31ba"
+				serviceId="nabu.utils.Runtime.getCurrentToken"
+				resultName="result10f73f74f5574c65b29a98b282626f9c"
+				temporaryMapping="true"
+				x="210"
+				y="209"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="c207477d385d40cfa8dba661477b01c9"
+				fixedValue="false">
+			<from>result10f73f74f5574c65b29a98b282626f9c/token/authenticationId</from>
+			<to>authenticationId</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="cfbff026c46f41cfb5d8fb866e1b8d3b"
+			label="authenticationId != null"
+			lineNumber="6">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="c6acfe39054a42b7a0495ac3790c8f1c"
+				serviceId="moduleImpl.crud.contributor.services.create"
+				resultName="result725cdecabd97428fb0843a244b8673f9"
+				temporaryMapping="true"
+				x="281"
+				y="62"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="d94c4e0e24b84ad7bc136e5a935fe34d"
+					fixedValue="false">
+				<from>organisation/id</from>
+				<to>instance/organisationId</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="82acf62f7b1e4c0789e53c6b956934ca"
+					fixedValue="false">
+				<from>authenticationId</from>
+				<to>instance/authenticationId</to>
+			</steps>
+		</steps>
+	</steps>
+</sequence>

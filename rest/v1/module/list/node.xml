@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-13T09:28:29.691+02:00" lastModified="2025-08-13T11:41:19.161+02:00" leaf="true" version="14">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>nabu.services.jdbc.Services.paging</references>
+    <references>moduleApi.api.v1.module.moduleList</references>
+    <references>moduleImpl.rest.v1.module.selectLatestVersionsOutput</references>
+    <references>moduleImpl.rest.v1.module.selectLatestVersions</references>
+    <references>nabu.services.jdbc.Services.page</references>
+    <references>moduleImpl.rest.v1.module.searchModules</references>
+    <references>moduleApi.api.v1.module.list</references>
+    <references>moduleApi.data.types.module</references>
+</node>

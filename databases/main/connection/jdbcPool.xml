@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<jdbcPool>
+    <driverClassName>org.h2.Driver</driverClassName>
+    <jdbcUrl>jdbc:h2:file:~/nabu/databases/moduleImpl.databases.main.connection-8fe93343aafb4dcfaa96cd2d115221ef</jdbcUrl>
+    <autoCommit>false</autoCommit>
+    <dialect>be.nabu.eai.module.jdbc.dialects.h2.H2Dialect</dialect>
+    <managedModels>moduleApi.data.model</managedModels>
+    <managedModels>moduleImpl.databases.main.model</managedModels>
+</jdbcPool>

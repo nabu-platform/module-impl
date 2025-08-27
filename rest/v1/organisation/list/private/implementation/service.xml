@@ -1,0 +1,277 @@
+<sequence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		disabled="false"
+		id="ccadf4dac46946a58d7c69a9d750265e"
+		lineNumber="1">
+	<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+			disabled="false"
+			id="7445b9b983064043aba8a29647c9cce7"
+			lineNumber="2">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+				disabled="false"
+				id="1511a26b53454aa0af968c86ec854ef2"
+				serviceId="nabu.web.application.Services.hasPermission"
+				resultName="resulte68e5d3f8e3c44d3a4f5f877bbe74278"
+				temporaryMapping="true"
+				x="94"
+				y="83"
+				invocationOrder="0"
+				asynchronous="false"
+				recache="false">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="561eb00a14b346bcbc38477cf3e401fc"
+					fixedValue="false">
+				<from>input/token</from>
+				<to>token</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="1e6528ad05724aed95c4eb41ae2eb300"
+					fixedValue="false">
+				<from>input/webApplicationId</from>
+				<to>webApplicationId</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="8ebad4f8ce604ea19edcb534fa3ea559"
+					fixedValue="true">
+				<from>context:$global</from>
+				<to>context</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="294ee86ec8504d1c9495d33303d7f9ca"
+					fixedValue="true">
+				<from>organisation.manage</from>
+				<to>action</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+				disabled="false"
+				id="513e140c5e7b4a46a2209417ef58dd7e"
+				fixedValue="false">
+			<from>resulte68e5d3f8e3c44d3a4f5f877bbe74278/response</from>
+			<to>canManage</to>
+		</steps>
+	</steps>
+	<steps xsi:type="be.nabu.libs.services.vm.step.Switch"
+			disabled="false"
+			id="94a6a37c1efc460c961dde50508b3aa2"
+			lineNumber="3">
+		<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+				disabled="false"
+				id="7ff60a72fc9441339644df252bb9a2a7"
+				label="canManage"
+				lineNumber="4">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+					disabled="false"
+					id="9e8caa0a1a944e9fa88f665fd60e312c"
+					serviceId="moduleImpl.crud.organisation.services.list"
+					resultName="result63bb17bc84744d46959d23967a915763"
+					temporaryMapping="true"
+					x="92"
+					y="97"
+					invocationOrder="0"
+					asynchronous="false"
+					recache="false">
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="c1a82102efbd4e5ab3e4959ffbbc0755"
+						fixedValue="false">
+					<from>input/query/orderBy</from>
+					<to>orderBy</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="c374be443a0742f6adbe946458474ee1"
+						fixedValue="false">
+					<from>input/query/limit</from>
+					<to>limit</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="faf4eccc113846c9b79bca7ef4b00543"
+						fixedValue="false">
+					<from>input/query/offset</from>
+					<to>offset</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="35a75f85fbe94b1293804b51a20b1772"
+						fixedValue="false">
+					<from>input/query/q</from>
+					<to>filter/q</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="40cd7b3801ec4a35811a83dc0140b0df"
+						fixedValue="false">
+					<from>input/query/ids</from>
+					<to>filter/id</to>
+				</steps>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="95941915e7e84f6795f44992a52ca812"
+					mask="true"
+					fixedValue="false">
+				<from>result63bb17bc84744d46959d23967a915763/results</from>
+				<to>output/content/organisations</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="1a508c2314b44f70bfe2a210d0a40718"
+					fixedValue="false">
+				<from>result63bb17bc84744d46959d23967a915763/page</from>
+				<to>output/content/page</to>
+			</steps>
+		</steps>
+		<steps xsi:type="be.nabu.libs.services.vm.step.Map"
+				disabled="false"
+				id="0504d51deacd477b98c94dd0c1dad8d8"
+				label="input/token/authenticationId != null"
+				lineNumber="5">
+			<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+					disabled="false"
+					id="fa413ea740794695b470ea35d9582133"
+					serviceId="moduleImpl.rest.v1.organisation.selectMyOrganisations"
+					resultName="result54925bb572114cefb8231bd3ce21bc27"
+					temporaryMapping="true"
+					x="387"
+					y="52"
+					invocationOrder="1"
+					asynchronous="false"
+					recache="false">
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="0fc2643418e644f992e5d53a589d801e"
+						fixedValue="false">
+					<from>input/token/authenticationId</from>
+					<to>parameters/authenticationId</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="165e3bc41ffa4385af4a33fff055c6b6"
+						fixedValue="false">
+					<from>input/query/orderBy</from>
+					<to>orderBy</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="18ab432616e44d50bf71ca879f0c30eb"
+						fixedValue="false">
+					<from>result60e84db2cfd4461f8fe92bb28ace2505/paging/limit</from>
+					<to>limit</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="c26b1c55e0d7431bb1d89dbd167ab8cb"
+						fixedValue="false">
+					<from>result60e84db2cfd4461f8fe92bb28ace2505/paging/offset</from>
+					<to>offset</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="13019ab5735d4fc5862dc4273defc70d"
+						fixedValue="true">
+					<from>true</from>
+					<to>inlineRowCount</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="207aeca817bb4a37aeef63033cf759e1"
+						fixedValue="false">
+					<from>input/query/ids</from>
+					<to>parameters/ids</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="dd9bfe6bf3b046ec8845f0091f06395f"
+						fixedValue="false">
+					<from>input/query/q</from>
+					<to>parameters/q</to>
+				</steps>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="0084e16a29684f888bede72fcbdab5fc"
+					fixedValue="false">
+				<from>result54925bb572114cefb8231bd3ce21bc27/results</from>
+				<to>output/content/organisations</to>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+					disabled="false"
+					id="dbabc8bb70f74b08960022e9727c10e5"
+					serviceId="nabu.services.jdbc.Services.paging"
+					resultName="result60e84db2cfd4461f8fe92bb28ace2505"
+					temporaryMapping="true"
+					x="52"
+					y="198"
+					invocationOrder="0"
+					asynchronous="false"
+					recache="false">
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="fa8c6440bf0c44209eb730497f743ac8"
+						fixedValue="false">
+					<from>input/query/limit</from>
+					<to>limit</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="5fd3f33ab3a4409aad7facd8d6a20519"
+						fixedValue="false">
+					<from>input/query/offset</from>
+					<to>offset</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="2622d96df039430f81138253190cd360"
+						fixedValue="true">
+					<from>100</from>
+					<to>maxLimit</to>
+				</steps>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Invoke"
+					disabled="false"
+					id="64f1da68769c428a983f6bb28870129c"
+					serviceId="nabu.services.jdbc.Services.page"
+					resultName="result55e670dbc5d34c80938e07eb193a7918"
+					temporaryMapping="true"
+					x="728"
+					y="183"
+					invocationOrder="2"
+					asynchronous="false"
+					recache="false">
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="10e646d6757744479a5b7255e3480ed6"
+						fixedValue="false">
+					<from>result60e84db2cfd4461f8fe92bb28ace2505/paging/limit</from>
+					<to>limit</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="885acf4a5329475ca5dd321e7a4bd13a"
+						fixedValue="false">
+					<from>result60e84db2cfd4461f8fe92bb28ace2505/paging/offset</from>
+					<to>offset</to>
+				</steps>
+				<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+						disabled="false"
+						id="b7dfdd022d364122ada5b682054751d6"
+						fixedValue="false">
+					<from>result54925bb572114cefb8231bd3ce21bc27/totalRowCount</from>
+					<to>totalRowCount</to>
+				</steps>
+			</steps>
+			<steps xsi:type="be.nabu.libs.services.vm.step.Link"
+					disabled="false"
+					id="657b68397a334b95a9b04f7c8e2ea6d9"
+					fixedValue="false">
+				<from>result55e670dbc5d34c80938e07eb193a7918/page</from>
+				<to>output/content/page</to>
+			</steps>
+		</steps>
+	</steps>
+</sequence>

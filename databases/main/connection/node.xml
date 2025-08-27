@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.jdbc.pool.JDBCPoolManager" created="2025-08-11T16:14:45.231+02:00" lastModified="2025-08-12T12:58:13.354+02:00" leaf="true" name="Connection" version="4">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleApi.data.model</references>
+    <references>moduleImpl.databases.main.model</references>
+</node>

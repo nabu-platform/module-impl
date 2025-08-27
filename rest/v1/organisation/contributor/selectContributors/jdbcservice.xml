@@ -1,0 +1,8 @@
+<jdbcService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<outputDefinition>nabu.cms.core.types.emodel.core.Account</outputDefinition>
+	<sql>select * from contributors c join accounts a on a.id = c.authentication_id
+	join users u on u.id = a.id
+	join nodes n on n.id = u.id
+where c.organisation_id = :organisationId
+	and (:q is null or lower(u.alias) like '%' || lower(:q) || '%')</sql>
+</jdbcService>

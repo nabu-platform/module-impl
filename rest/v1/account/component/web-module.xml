@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<webModule>
+    <path>/otr</path>
+    <webFragments>moduleImpl.rest.v1.account.getApiKey</webFragments>
+    <webFragments>moduleImpl.rest.v1.account.request</webFragments>
+</webModule>

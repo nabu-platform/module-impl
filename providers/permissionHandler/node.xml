@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.services.vm.VMServiceManager" created="2025-08-12T15:20:03.680+02:00" lastModified="2025-08-14T13:39:22.005+02:00" leaf="true" version="14">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.crud.contributor.types.output</references>
+    <references>nabu.cms.core.providers.security.permissionHandler</references>
+    <references>be.nabu.libs.authentication.api.PermissionHandler.hasPermission</references>
+    <references>moduleImpl.crud.organisation.types.output</references>
+    <references>moduleImpl.crud.organisation.services.get</references>
+    <references>java.lang.Boolean</references>
+    <references>moduleImpl.crud.contributor.services.list</references>
+    <references>java.lang.String</references>
+    <references>be.nabu.libs.authentication.api.Token</references>
+    <todos>
+        <id>moduleImpl.providers.permissionHandler:c5e6a2aa529f4e008219f88848d578b4</id>
+        <tags>moduleImpl</tags>
+        <todo>we should distinguish further, but for now if you are a contributor you can do anything</todo>
+    </todos>
+</node>

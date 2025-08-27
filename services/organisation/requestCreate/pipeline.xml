@@ -1,0 +1,8 @@
+<structure name="pipeline">
+    <structure name="input">
+        <structure allow="name, description" definition="moduleImpl.rest.v1.organisation.createInput" name="organisation"/>
+    </structure>
+    <structure name="output"/>
+    <structure collectionName="organisations" definition="moduleImpl.databases.main.types.organisation" name="organisation"/>
+    <field minOccurs="0" name="authenticationId" type="java.lang.String"/>
+</structure>

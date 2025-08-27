@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.rest.provider.RESTServiceManager" created="2025-08-13T09:55:40.435+02:00" lastModified="2025-08-13T09:58:33.037+02:00" leaf="true" version="5">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.crud.moduleVersion.types.output</references>
+    <references>moduleImpl.crud.moduleVersion.services.list</references>
+    <references>nabu.frameworks.datastore.Services.retrieve</references>
+    <references>java.lang.Long</references>
+    <references>nabu.frameworks.datastore.Services.properties</references>
+    <references>java.lang.String</references>
+    <references>moduleApi.api.v1.module.download</references>
+    <references>moduleImpl.crud.module.types.output</references>
+    <references>java.io.InputStream</references>
+    <references>moduleImpl.crud.module.services.list</references>
+</node>

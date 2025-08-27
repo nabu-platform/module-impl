@@ -1,0 +1,7 @@
+<structure interface="moduleImpl.rest.v1.organisation.contributor.remove:api" name="pipeline">
+    <structure name="input"/>
+    <structure name="output"/>
+    <structure collectionName="organisations" definition="moduleImpl.crud.organisation.types.output" enricher="moduleImpl.crud.organisation.services.list" name="organisation" persister="moduleImpl.crud.organisation.batch.updateAll"/>
+    <structure collectionName="accounts" definition="nabu.cms.core.crud.account.types.output" duplicate="id, created, modified" enricher="nabu.cms.core.crud.account.services.list" minOccurs="0" name="account" persister="nabu.cms.core.crud.account.batch.updateAll"/>
+    <structure collectionName="contributors" definition="moduleImpl.crud.contributor.types.output" enricher="moduleImpl.crud.contributor.services.list" minOccurs="0" name="contributor" persister="moduleImpl.crud.contributor.batch.updateAll"/>
+</structure>

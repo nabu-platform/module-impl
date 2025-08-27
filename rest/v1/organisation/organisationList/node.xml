@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<node artifactManager="be.nabu.eai.module.types.structure.StructureManager" created="2025-08-14T10:19:31.614+02:00" lastModified="2025-08-14T13:10:55.034+02:00" leaf="true" version="4">
+    <environmentId>ares</environmentId>
+    <hidden>false</hidden>
+    <locked>false</locked>
+    <properties/>
+    <references>moduleImpl.rest.v1.organisation.organisationOutput</references>
+    <references>be.nabu.eai.repository.api.Page</references>
+</node>
