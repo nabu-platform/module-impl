@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <jdbcPool>
+    <poolProxy>shared.databases.main.connection</poolProxy>
     <driverClassName>org.h2.Driver</driverClassName>
-    <jdbcUrl>jdbc:h2:file:~/nabu/databases/moduleImpl.databases.main.connection-8fe93343aafb4dcfaa96cd2d115221ef</jdbcUrl>
+    <jdbcUrl>jdbc:h2:file:~/nabu/databases/shared.databases.main.connection-41b8d51f1ac14a22a200007a71c4005c</jdbcUrl>
     <autoCommit>false</autoCommit>
     <dialect>be.nabu.eai.module.jdbc.dialects.h2.H2Dialect</dialect>
     <managedModels>moduleApi.data.model</managedModels>
